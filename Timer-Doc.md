@@ -12,7 +12,7 @@ const { time, start, stop, reset } = useTimer(
   "timerName",
 );
 ```
-**Należy zwrócić szczególną uwagę aby używać unikatowej nazwy localStorage**
+**Należy zwrócić szczególną uwagę aby używać unikatowej nazwy localStorage!!!!**
 
 Komponent ExampleTimerComponent jest przykładowym zastosowaniem hooka.
 * uruchamia timer na 10s
