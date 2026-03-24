@@ -89,4 +89,6 @@ export function ExampleNotification() {
 }
 
 ```
+### Uwagi
+Jeśli chcesz aby twój komponent zawierający useTimeNotification działał na każdej stronie aplikacji możesz wywołać go w main 
 
