@@ -8,7 +8,7 @@ const testNotification: AppNotification = {
    options: { body: "To powiadomienie wysyła się cyklicznie co 30 sekund." },
 };
 ```
-Custom hook useNotifications zwraca 2 metody requestPermission do uzyskiwania pozwoleń na powiadomienia, sendNotification do wysyłania powiadomień. Ponadto zwraca wartość zmiennej permission przechowującej stan zezwoleń
+Custom hook useNotifications zwraca 2 metody requestPermission do uzyskiwania pozwoleń na powiadomienia, sendNotification do wysyłania powiadomień. Ponadto zwraca wartość zmiennej permission przechowującej stan zezwoleń \n
 _przykładowe użycie tych metod w pliku exercises_TestPushApi.tsx_
 ```js
   return (
