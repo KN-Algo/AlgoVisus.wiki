@@ -68,7 +68,7 @@ export function ExampleNotification() {
     DEFAULT_TIME,
   );
 
-//Sprawdzanie pozwolenia na uruchomienie
+//Sprawdzanie pozwolenia brak prosimy jest uruchamiamy timer
   useEffect(() => {
     if (permission !== "granted") {
       requestPermission();
@@ -77,7 +77,7 @@ export function ExampleNotification() {
     }
   }, [permission]);
 
-//usuchomienie cykliczne 
+//cykliczne uruchamianie
   useEffect(() => {
     if (timer.time === 0 && permission === "granted") {
       timer.reset();
