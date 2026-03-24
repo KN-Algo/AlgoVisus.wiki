@@ -1,5 +1,5 @@
 ## useNotification.tsx
-Aby stworzyć powiadomienie należy wykorzystać typ Notification z pliku useNotifications. zmienna typu składa się z tytułu oraz ocji w których można zapisać tekst powiadomienia
+Aby stworzyć powiadomienie należy wykorzystać typ `Notification` z pliku `useNotifications`. Zmienna typu składa się z tytułu oraz opcji w których można zapisać tekst powiadomienia:
 ```js
 import { type AppNotification } from "./useNotifications";
 
@@ -8,7 +8,11 @@ const testNotification: AppNotification = {
    options: { body: "To powiadomienie wysyła się cyklicznie co 30 sekund." },
 };
 ```
-Custom hook useNotifications zwraca 2 metody requestPermission do uzyskiwania pozwoleń na powiadomienia, sendNotification do wysyłania powiadomień. Ponadto zwraca wartość zmiennej permission przechowującej stan zezwoleń
+Custom hook `useNotifications` zwraca 2 metody:
+- requestPermission do uzyskiwania pozwoleń na powiadomienia,
+- sendNotification do wysyłania powiadomień. 
+
+Ponadto zwraca wartość zmiennej `permission` przechowującej stan zezwoleń.
 
 _przykładowe użycie tych metod w pliku exercises_TestPushApi.tsx_
 ```js
@@ -31,12 +35,10 @@ _przykładowe użycie tych metod w pliku exercises_TestPushApi.tsx_
           >
             Wyślij raz (Teraz)
           </button>
-.
-.
-.
+[...]
 ```
 ## useTimeNotification.tsx
-Celem tego custom hooka jest wykorzystanie możliwości hooków useTimer i useNotifications. Hook pozwala wysyłać powiadomienia po określonym czasie. Hook pozwala na wykorzystywanie metod timera: start, stop, reset. Jako przykład pokarzemy komponent cyklicznego timera wysyłający powiadomienia po określonej liczbie sekund:
+Celem tego custom hooka jest wykorzystanie możliwości hooków `useTimer` i `useNotifications`. Hook pozwala wysyłać powiadomienia po określonym czasie. Hook pozwala na wykorzystywanie metod timera: start, stop, reset. Jako przykład pokażemy komponent cyklicznego timera wysyłający powiadomienia po określonej liczbie sekund:
 
 ```js
 import { useEffect } from "react";
