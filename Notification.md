@@ -47,23 +47,28 @@ import {
 } from "../hooks/useNotifications";
 import type { Time } from "../hooks/useTimer";
 
-const DEFAULT_TIME: Time = { hour: 0, minut: 0, second: 30 };
+//wykorzystanie typu Time
+const DEFAULT_TIME: Time = { hour: 0, minut: 0, second: 30 }; 
 
 export function ExampleNotification() {
-  const { permission, requestPermission, sendNotification } =
+//użycie useNotification
+  const { permission, requestPermission, sendNotification } = 
     useNotifications();
 
+//Stworzenie stosownej wiadomości
   const testNotification: AppNotification = {
     title: "Cykliczne powiadomienie ⏰",
     options: { body: "To powiadomienie wysyła się cyklicznie co 30 sekund." },
   };
 
+//Deklaracja useTimeNotification z potrzebnymi parametrami!!!
   const timer = useTimeNotification(
     sendNotification,
     testNotification,
     DEFAULT_TIME,
   );
 
+//Sprawdzanie pozwolenia na uruchomienie
   useEffect(() => {
     if (permission !== "granted") {
       requestPermission();
@@ -72,6 +77,7 @@ export function ExampleNotification() {
     }
   }, [permission]);
 
+//usuchomienie cykliczne 
   useEffect(() => {
     if (timer.time === 0 && permission === "granted") {
       timer.reset();
