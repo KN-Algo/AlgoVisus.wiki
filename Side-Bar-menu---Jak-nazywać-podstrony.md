@@ -9,3 +9,5 @@ Strony z ćwiczeniami powinny zawierać przedrostek exercises_ , wszystko co zna
 Strony z kategorii inne np. Autorzy, Artykuły itd. powinny zawierać przedrostek other_ .
 
 Na dole menu powinny znajdować się podstrony z przedrostkiem footer_ np. Ustawiania lub opcja wyloguj.
+
+Jeżeli w nazwie podstrony dodamy znaki "_" (po przedrostku) to wszystkie tego typu znaki zamienią się na spacje żeby były lepiej czytelne w menu
